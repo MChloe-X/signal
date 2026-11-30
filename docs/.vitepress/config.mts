@@ -1,0 +1,2 @@
+import { defineConfig } from 'vitepress'
+export default defineConfig({lang:'zh-CN',title:'Signal',description:'穿透信息噪声，捕捉价值信号',base:'/signal/',themeConfig:{search:{provider:'local'},nav:[{text:'首页',link:'/'},{text:'日报',link:'/daily/'},{text:'项目库',link:'/projects/'}],sidebar:[{text:'每日信号',items:[{text:'历史归档',link:'/daily/'},{text:'2026-11-30',link:'/daily/2026-11-30'}]},{text:'技术资产',items:[{text:'开源项目库',link:'/projects/'}]}]}})
