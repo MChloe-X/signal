@@ -1,0 +1,12 @@
+{
+  "name": "signal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vitepress build docs",
+    "dev": "vitepress dev docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
