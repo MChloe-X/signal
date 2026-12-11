@@ -7,7 +7,7 @@ hero:
   actions:
     - theme: brand
       text: 阅读最新日报
-      link: /daily/2026-12-10
+      link: /daily/2026-12-11
     - theme: alt
       text: 开源项目库
       link: /projects/
